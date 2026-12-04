@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/andrewheberle/renovate-config/compare/v1.1.0...v1.2.0) (2026-12-03)
+
+
+### Features
+
+* **default:** rewrite Go import paths on major module updates ([#10](https://github.com/andrewheberle/renovate-config/issues/10)) ([be4d9e0](https://github.com/andrewheberle/renovate-config/commit/be4d9e0794c20dcf11c8fb763b40b9425432d5cd))
+
 ## [1.1.0](https://github.com/andrewheberle/renovate-config/compare/v1.0.1...v1.1.0) (2026-11-22)
 
 
